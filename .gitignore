@@ -1,0 +1,22 @@
+# ảnh/video/nhạc của khách và file sinh ra: KHÔNG đưa lên repo công khai
+src/
+img/
+clips/
+list/
+parts/
+stills/
+prev/
+m/
+tmpc/
+th/
+fonts/
+*.mp4
+*.mp3
+*.m4a
+*.jpg
+*.npy
+*.log
+info.txt
+__pycache__/
+.env*
+parts.txt
